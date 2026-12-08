@@ -2,4 +2,4 @@
 
 Ovdje će se nalaziti HTML/CSS i možda JavaScript koji čine moju osobnu web stranicu.
 
-Adresa web stranice je: https://rpaukovic08.github.io
+Adresa web stranice je: https://robertpaukovic1.github.io
